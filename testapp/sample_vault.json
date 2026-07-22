@@ -1,0 +1,5 @@
+[ {
+  "parameter" : "role",
+  "value" : "admin",
+  "path" : "securityQuestion.admin"
+} ]
